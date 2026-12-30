@@ -14,14 +14,14 @@
         "class": "intensity-med"
     },
     {
-        "country": "Syria",
-        "attacks": "1",
+        "country": "Lebanon",
+        "attacks": "0",
         "intensity": "Low",
-        "trend": "up",
+        "trend": "down",
         "class": "intensity-low"
     },
     {
-        "country": "Lebanon",
+        "country": "Syria",
         "attacks": "0",
         "intensity": "Low",
         "trend": "down",
